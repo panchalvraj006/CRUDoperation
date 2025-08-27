@@ -1,0 +1,1 @@
+print("Hello, Vraj! Python is running in VS Code 🚀")
